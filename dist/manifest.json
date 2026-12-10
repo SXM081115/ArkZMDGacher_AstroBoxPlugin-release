@@ -1,7 +1,7 @@
 {
     "name": "环上终末地配置器",
     "icon": "icon.png",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "description": "环上终末地（明日方舟：终末地）资源包管理：默认资源包 + 实时抓取 + 下发",
     "author": "SXM",
     "website": "https://github.com/SXM081115",
